@@ -43,6 +43,49 @@
     "line": "Five levers, light-touch to firm",
     "line2": "academy.imedmanagement.com.au"
    }
+  },
+  {
+   "id": "2026-12-08-imm-therapeutic-duplication",
+   "date": "2026-12-08",
+   "brand": "imm",
+   "card": {
+    "photo": "pexels:5155762",
+    "pos": "50% 50%",
+    "eyebrow": "Therapeutic duplication",
+    "headline": "Two medicines, one effect. *The scheme funds both.*",
+    "sub": "Duplication adds safety risk and cost without improving outcomes, and multiple prescribers make it common.",
+    "stat": [
+     "3",
+     "pain medicines at once, from providers unaware of each other"
+    ]
+   },
+   "story": {
+    "eyebrow": "New insight",
+    "line": "Read the full article on our website",
+    "line2": "imedmanagement.com.au/insights"
+   }
+  },
+  {
+   "id": "2026-12-08-academy-psychedelic-approval",
+   "date": "2026-12-08",
+   "brand": "academy",
+   "card": {
+    "photo": "pexels:4506242",
+    "fy": 0.5,
+    "eyebrow": "30-minute treatment briefing",
+    "headline": "Lawful to prescribe is *not the same as approved.*",
+    "sub": "MDMA and psilocybin courses are costly and loosely defined. Know what you are funding.",
+    "chips": [
+     "30 minutes",
+     "ANZIIF CIP 0.5 pts",
+     "$150"
+    ]
+   },
+   "story": {
+    "eyebrow": "IMM Academy",
+    "line": "Authorised prescribers since July 2023",
+    "line2": "academy.imedmanagement.com.au"
+   }
   }
  ]
 }
