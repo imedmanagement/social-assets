@@ -343,5 +343,19 @@
     "brand": "academy",
     "card": "https://raw.githubusercontent.com/imedmanagement/social-assets/main/cards/2026-12-08-academy-psychedelic-approval.jpg",
     "story": "https://raw.githubusercontent.com/imedmanagement/social-assets/main/stories/2026-12-08-academy-psychedelic-approval.jpg"
+  },
+  {
+    "id": "2026-12-09-imm-rtw-roadmap",
+    "date": "2026-12-09",
+    "brand": "imm",
+    "card": "https://raw.githubusercontent.com/imedmanagement/social-assets/main/cards/2026-12-09-imm-rtw-roadmap.jpg",
+    "story": "https://raw.githubusercontent.com/imedmanagement/social-assets/main/stories/2026-12-09-imm-rtw-roadmap.jpg"
+  },
+  {
+    "id": "2026-12-09-academy-insurer-grade-report",
+    "date": "2026-12-09",
+    "brand": "academy",
+    "card": "https://raw.githubusercontent.com/imedmanagement/social-assets/main/cards/2026-12-09-academy-insurer-grade-report.jpg",
+    "story": "https://raw.githubusercontent.com/imedmanagement/social-assets/main/stories/2026-12-09-academy-insurer-grade-report.jpg"
   }
 ]
