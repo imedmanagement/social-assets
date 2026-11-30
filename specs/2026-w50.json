@@ -86,6 +86,49 @@
     "line": "Authorised prescribers since July 2023",
     "line2": "academy.imedmanagement.com.au"
    }
+  },
+  {
+   "id": "2026-12-09-imm-rtw-roadmap",
+   "date": "2026-12-09",
+   "brand": "imm",
+   "card": {
+    "photo": "pexels:34670926",
+    "pos": "50% 50%",
+    "eyebrow": "SIRA Return to Work Roadmap",
+    "headline": "The first four weeks *predict the outcome.*",
+    "sub": "13-week return to work rates fell from 88% to 79%. SIRA's Roadmap targets early intervention.",
+    "stat": [
+     "79%",
+     "13-week return to work rate in 2024-25, down from 88%"
+    ]
+   },
+   "story": {
+    "eyebrow": "New insight",
+    "line": "Read the full article on our website",
+    "line2": "imedmanagement.com.au/insights"
+   }
+  },
+  {
+   "id": "2026-12-09-academy-insurer-grade-report",
+   "date": "2026-12-09",
+   "brand": "academy",
+   "card": {
+    "photo": "pexels:3987020",
+    "fy": 0.5,
+    "eyebrow": "Medication Review in Personal Injury Schemes",
+    "headline": "One report, *three different readers.*",
+    "sub": "Separate findings, opinion and recommendations, then split recommendations by audience.",
+    "chips": [
+     "8 hours",
+     "6 modules",
+     "$1,100"
+    ]
+   },
+   "story": {
+    "eyebrow": "IMM Academy",
+    "line": "Module 6: The Insurer-Grade Report",
+    "line2": "academy.imedmanagement.com.au"
+   }
   }
  ]
 }
