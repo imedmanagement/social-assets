@@ -357,5 +357,19 @@
     "brand": "academy",
     "card": "https://raw.githubusercontent.com/imedmanagement/social-assets/main/cards/2026-12-09-academy-insurer-grade-report.jpg",
     "story": "https://raw.githubusercontent.com/imedmanagement/social-assets/main/stories/2026-12-09-academy-insurer-grade-report.jpg"
+  },
+  {
+    "id": "2026-12-10-imm-sira-guidelines",
+    "date": "2026-12-10",
+    "brand": "imm",
+    "card": "https://raw.githubusercontent.com/imedmanagement/social-assets/main/cards/2026-12-10-imm-sira-guidelines.jpg",
+    "story": "https://raw.githubusercontent.com/imedmanagement/social-assets/main/stories/2026-12-10-imm-sira-guidelines.jpg"
+  },
+  {
+    "id": "2026-12-10-academy-escalation",
+    "date": "2026-12-10",
+    "brand": "academy",
+    "card": "https://raw.githubusercontent.com/imedmanagement/social-assets/main/cards/2026-12-10-academy-escalation.jpg",
+    "story": "https://raw.githubusercontent.com/imedmanagement/social-assets/main/stories/2026-12-10-academy-escalation.jpg"
   }
 ]
