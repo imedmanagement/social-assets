@@ -129,6 +129,49 @@
     "line": "Module 6: The Insurer-Grade Report",
     "line2": "academy.imedmanagement.com.au"
    }
+  },
+  {
+   "id": "2026-12-10-imm-sira-guidelines",
+   "date": "2026-12-10",
+   "brand": "imm",
+   "card": {
+    "photo": "pexels:30893737",
+    "pos": "50% 50%",
+    "eyebrow": "SIRA Workers Compensation Guidelines",
+    "headline": "Reasonably necessary is *not absolutely necessary.*",
+    "sub": "Treatment is decided on the facts of each case. Know what needs pre-approval.",
+    "stat": [
+     "48 hours",
+     "Services in this window can proceed without pre-approval"
+    ]
+   },
+   "story": {
+    "eyebrow": "New insight",
+    "line": "Read the full article on our website",
+    "line2": "imedmanagement.com.au/insights"
+   }
+  },
+  {
+   "id": "2026-12-10-academy-escalation",
+   "date": "2026-12-10",
+   "brand": "academy",
+   "card": {
+    "photo": "pexels:9669807",
+    "fy": 0.5,
+    "eyebrow": "Medication Risk in Return to Work",
+    "headline": "Raise the concern with *the right person.*",
+    "sub": "Choose the escalation path for safety concerns and stalled recovery, then close the loop.",
+    "chips": [
+     "8 hours",
+     "ANZIIF CIP 8 pts",
+     "$550"
+    ]
+   },
+   "story": {
+    "eyebrow": "IMM Academy",
+    "line": "Module 6: Escalation and collaboration",
+    "line2": "academy.imedmanagement.com.au"
+   }
   }
  ]
 }
